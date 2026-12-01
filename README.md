@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&height=120&section=header" alt="Cabeçalho decorativo"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,100:f97316&height=120&section=header" alt="Cabeçalho decorativo"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ff0000&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+I'M+CAIO+GABRIEL;QA+ANALYST;TEST+AUTOMATION;WELCOME!)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ef4444&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+I'M+CAIO+GABRIEL;QA+ANALYST;TEST+AUTOMATION;WELCOME!)](https://github.com/DenverCoder1/readme-typing-svg)
 
 </div>
 
@@ -23,7 +23,7 @@
 <br/><br/>
 
 <a href="https://cgb102000.github.io/Projetos-publicos/Portifolio/" target="_blank">
-  <img src="https://img.shields.io/badge/Visitar%20meu%20portf%C3%B3lio-ff0000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visitar meu portfólio" />
+  <img src="https://img.shields.io/badge/Visitar%20meu%20portf%C3%B3lio-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visitar meu portfólio" />
 </a>
 
 <sub>Apresentação, habilidades, projetos e contato em um só lugar</sub>
@@ -98,7 +98,7 @@
 <!-- PR-STATUS:start -->
 | Projeto | O que fiz | Status |
 |---|---|---|
-| **[AncientBeast](https://github.com/FreezingMoon/AncientBeast)** · jogo de estratégia por turnos | Efeitos visuais, melhorias de interface, sons, controles por mouse e toque, e rótulos automáticos de PR no CI | <a href="https://github.com/pulls?q=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Amerged&label=integrados&color=2ea44f&style=flat-square" alt="integrados" /></a> <a href="https://github.com/pulls?q=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Aopen"><img src="https://img.shields.io/github/issues-search?query=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Aopen&label=em%20an%C3%A1lise&color=ff0000&style=flat-square" alt="em análise" /></a> |
+| **[AncientBeast](https://github.com/FreezingMoon/AncientBeast)** · jogo de estratégia por turnos | Efeitos visuais, melhorias de interface, sons, controles por mouse e toque, e rótulos automáticos de PR no CI | <a href="https://github.com/pulls?q=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Amerged&label=integrados&color=2ea44f&style=flat-square" alt="integrados" /></a> <a href="https://github.com/pulls?q=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Aopen"><img src="https://img.shields.io/github/issues-search?query=repo%3AFreezingMoon/AncientBeast%20author%3Acgb102000%20is%3Apr%20is%3Aopen&label=em%20an%C3%A1lise&color=f97316&style=flat-square" alt="em análise" /></a> |
 | **[Ant Design](https://github.com/ant-design/ant-design)** | Tradução pt-BR (textos de acessibilidade que faltavam e correções) e QA de PRs e bugs na versão 6, com medições publicadas nas issues | [✅ Integrado](https://github.com/ant-design/ant-design/pull/60002) |
 | **[Bruno](https://github.com/usebruno/bruno)** | Botão de copiar do "Generate Code" aparecendo só ao passar o mouse | [🔍 Em análise](https://github.com/usebruno/bruno/pull/9959) |
 | **[Flowise](https://github.com/FlowiseAI/Flowise)** | Menu lateral sincronizado com a rota ao clicar no logo | [🔍 Em análise](https://github.com/FlowiseAI/Flowise/pull/6580) |
@@ -163,8 +163,8 @@
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cgb102000&layout=compact&card_width=380&hide_border=true&bg_color=0d1117&title_color=ff0000&text_color=c9d1d9" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cgb102000&layout=compact&card_width=380&hide_border=true&bg_color=ffffff&title_color=ff0000&text_color=24292f" alt="Linguagens mais usadas" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cgb102000&layout=compact&card_width=380&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cgb102000&layout=compact&card_width=380&hide_border=true&bg_color=ffffff&title_color=ef4444&text_color=24292f" alt="Linguagens mais usadas" />
 </picture>
 
 </div>
@@ -205,8 +205,8 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=cgb102000&color=red&style=for-the-badge" alt="Contador de visualizações do perfil"/>
+<img src="https://komarev.com/ghpvc/?username=cgb102000&color=ef4444&style=for-the-badge" alt="Contador de visualizações do perfil"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&height=120&section=footer" alt="Rodapé decorativo"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,100:ef4444&height=120&section=footer" alt="Rodapé decorativo"/>
