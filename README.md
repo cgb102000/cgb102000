@@ -104,3 +104,109 @@
 | **[Flowise](https://github.com/FlowiseAI/Flowise)** | Menu lateral sincronizado com a rota ao clicar no logo | [🔍 Em análise](https://github.com/FlowiseAI/Flowise/pull/6580) |
 | **[task_manager](https://github.com/Navashub/task_manager)** | Paginação nos endpoints de tarefas e usuários | [✅ Integrado](https://github.com/Navashub/task_manager/pull/18) |
 <!-- PR-STATUS:end -->
+
+---
+
+## 🛠️ Tech Stack
+
+### QA & Testing
+
+<p>
+  <img src="https://img.shields.io/badge/-Robot%20Framework-0D1117?style=for-the-badge&logo=robotframework&logoColor=white" alt="Robot Framework" />
+  <img src="./icons/playwright-badge.svg" alt="Playwright" />
+  <img src="https://img.shields.io/badge/-Postman-0D1117?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/-Bruno-0D1117?style=for-the-badge&logo=bruno&logoColor=white" alt="Bruno" />
+  <img src="https://img.shields.io/badge/-Azure%20DevOps-0D1117?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/-Kibana-0D1117?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana" />
+</p>
+
+### Linguagens e bancos
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,html,css,nodejs,react,mysql,postgres,mongodb" alt="JavaScript, Python, HTML, CSS, Node.js, React, MySQL, PostgreSQL e MongoDB" />
+  <img src="./icons/firebird.svg" width="48" height="48" alt="Firebird" />
+  <img src="./icons/sql.svg" width="48" height="48" alt="SQL" />
+</p>
+
+### Automação & IA
+
+<p>
+  <img src="https://img.shields.io/badge/-n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/-OpenAI-412991?style=for-the-badge" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/-Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+</p>
+
+**Modelos open source**
+
+<p>
+  <img src="https://img.shields.io/badge/-Qwen-615CED?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen" />
+  <img src="https://img.shields.io/badge/-DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
+  <img src="https://img.shields.io/badge/-Ollama-0D1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</p>
+
+### Ferramentas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,linux,vercel" alt="Git, GitHub, VS Code, Visual Studio, Docker, Linux e Vercel" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/cgb102000/cgb102000/output/metrics.svg" alt="Métricas do GitHub de cgb102000: atividade, comunidade, repositórios e calendário de contribuições" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cgb102000&layout=compact&card_width=380&hide_border=true&bg_color=0d1117&title_color=ff0000&text_color=c9d1d9" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cgb102000&layout=compact&card_width=380&hide_border=true&bg_color=ffffff&title_color=ff0000&text_color=24292f" alt="Linguagens mais usadas" />
+</picture>
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cgb102000/cgb102000/output/activity-overview-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/cgb102000/cgb102000/output/activity-overview.svg" alt="Activity overview: commits, pull requests, issues e code review" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cgb102000/cgb102000/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/cgb102000/cgb102000/output/github-contribution-grid-snake.svg" alt="Animação do histórico de contribuições" />
+</picture>
+
+</div>
+
+---
+
+## 🌐 Contato
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/caio-g-42626a134/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:caiogabriel10@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=cgb102000&color=red&style=for-the-badge" alt="Contador de visualizações do perfil"/>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&height=120&section=footer" alt="Rodapé decorativo"/>
