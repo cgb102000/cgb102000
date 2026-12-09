@@ -13,7 +13,6 @@ const AB_ROW = `| **[AncientBeast](https://github.com/FreezingMoon/AncientBeast)
 const PRS = [
 	{ project: 'Ant Design', repo: 'ant-design/ant-design', number: 60002, work: 'Tradução pt-BR (textos de acessibilidade que faltavam e correções) e QA de PRs e bugs na versão 6, com medições publicadas nas issues' },
 	{ project: 'Bruno', repo: 'usebruno/bruno', number: 9959, work: 'Botão de copiar do "Generate Code" aparecendo só ao passar o mouse' },
-	{ project: 'Flowise', repo: 'FlowiseAI/Flowise', number: 6580, work: 'Menu lateral sincronizado com a rota ao clicar no logo' },
 	{ project: 'task_manager', repo: 'Navashub/task_manager', number: 18, work: 'Paginação nos endpoints de tarefas e usuários' },
 ];
 
