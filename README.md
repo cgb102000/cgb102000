@@ -65,6 +65,8 @@
 | **Portfólio** | Meu site pessoal: apresentação, habilidades, projetos e contato, com menu para celular e fundo de partículas. HTML, CSS e JavaScript puro. | 🌐 [Acessar](https://cgb102000.github.io/Projetos-publicos/Portifolio/) · [Código](https://github.com/cgb102000/Projetos-publicos/tree/main/Portifolio) |
 | **Faturô** | Sistema de gestão para pequenos negócios: caixa, mesas com QR Code, estoque, equipe com permissões, dashboard com DRE e dicas geradas por IA. React, Node.js, MongoDB. | 🌐 [Acessar](https://faturo-frontend.vercel.app/home) · Repositório privado |
 | **Gerador de Imagens** | Gera imagens com IA a partir de uma descrição, grátis e sem cadastro: estilos, formatos, galeria pública, filtro de conteúdo, denúncias e página de moderação. React + Ant Design, Cloudflare Workers, D1 e Workers AI. | 🌐 [Acessar](https://cgb102000.github.io/gerador-imagens/) · [Código](https://github.com/cgb102000/gerador-imagens) |
+| **Risquito** | Livro de colorir personalizado: você escolhe o tema, a IA desenha e uma pessoa revisa cada página. Vem em PDF, com 20 desenhos para imprimir. O site tem um livro de exemplo para pintar na tela e 3 folhas grátis; a venda ainda não abriu. JavaScript, Cloudflare Workers, D1 e Workers AI. | 🌐 [Acessar](https://risquito.caiogabriel10.workers.dev) · Repositório privado |
+| **NutriVision AI** | Tire uma foto da refeição e a IA estima calorias e macronutrientes. Diário nutricional, metas diárias, sequência de dias e pontos. Login com Google. React, Supabase. | 🌐 [Acessar](https://nutri-vision-umber.vercel.app) · Repositório privado |
 | **VOLT Fitness** | App de treinos com rotina semanal, execução marcando as séries de cada exercício e painel de progresso com sequência de dias e histórico. Login com Google. Lovable. | 🌐 [Acessar](https://voltfitness.lovable.app) · Repositório privado |
 | **GeekCore** | Plataforma fullstack de filmes e animes: catálogo, login, perfis, favoritos e comentários. React, Node.js, MongoDB. | 🌐 [Acessar](https://cgb102000.github.io/Projetos-publicos/GeekCore/) · [Código](https://github.com/cgb102000/Projetos-publicos/tree/main/GeekCore) |
 | **GeekHub** | Catálogo que consome a API REST do GeekCore: busca, filtros e detalhes. | 🌐 [Acessar](https://cgb102000.github.io/Projetos-publicos/GeekHub/) · [Código](https://github.com/cgb102000/Projetos-publicos/tree/main/GeekHub) |
@@ -72,6 +74,13 @@
 | **Pokédex** | Busca de Pokémon em tempo real com a PokéAPI. | 🌐 [Acessar](https://cgb102000.github.io/Projetos-publicos/Pokedex/) · [Código](https://github.com/cgb102000/Projetos-publicos/tree/main/Pokedex) |
 | **Música para Todos** | Busca de músicas, artistas e álbuns com a Web API do Spotify. | 🌐 [Acessar](https://cgb102000.github.io/Projetos-publicos/Spotify/) · [Código](https://github.com/cgb102000/Projetos-publicos/tree/main/Spotify) |
 | **Ciclos** | App para acompanhar ciclos de medicamentos: calendário, doses, lembretes no Telegram e controle de estoque. PWA instalável. Node.js, PostgreSQL, Prisma. | Repositório privado |
+
+### 📱 Aplicativos Android
+
+| Projeto | Descrição | Links |
+|---|---|---|
+| **Jabuti Apps** | Minha marca de aplicativos para Android em português: apps simples, com letra que dá para ler e poucos botões. Site em HTML e CSS. | 🌐 [Acessar](https://cgb102000.github.io/) · [Código do site](https://github.com/cgb102000/cgb102000.github.io) |
+| **Bíblia Águas Tranquilas** | A Bíblia inteira em português, sem internet e sem cadastro: versículo do dia com lembrete, letra ajustável, modo escuro, leitura em voz alta, busca e versículos salvos. Em preparação para a Google Play. Kotlin, Jetpack Compose. | 🌐 [Conhecer](https://cgb102000.github.io/) · Repositório privado |
 
 ### 🛠️ Ferramentas
 
